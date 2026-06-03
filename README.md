@@ -1,3 +1,6 @@
+<img width="1376" height="683" alt="Screenshot 2026-06-02 at 9 00 40 PM" src="https://github.com/user-attachments/assets/d875915a-d229-4c66-93f0-2b9125c60420" />
+
+
 # Hermes Agent on AWS (CDK)
 
 A minimal AWS CDK app that stands up an always-on EC2 host running the
